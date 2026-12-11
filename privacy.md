@@ -9,7 +9,7 @@ English | [Deutsch](datenschutz.html) · [Home](./)
 
 # Privacy Policy for the App "Rustproof"
 
-Last updated: 24.11.2026
+Last updated: 09.12.2026
 
 This privacy policy is a translation of the German version. In case of doubt, the German version applies.
 
@@ -26,7 +26,11 @@ You can reach me at this email address with any questions about data protection.
 
 Rustproof stores all entries you create (e.g. activities, point values, targets, penalty rules, plans and history) exclusively on your device. As the developer, I have no access to this data. The app does not require a user account and does not transfer your entries to me or to third parties.
 
-If you uninstall the app or delete the app data, this data is removed from your device. You can back up your data beforehand using the export function.
+If you uninstall the app or delete the app data, this data is removed from your device. Beforehand, you can save it as a file using the backup function and restore it later, e.g. on a new phone, or output it as a CSV file using the export function. You decide where to store these files (e.g. on your device or in a cloud storage of your choice); the app does not transfer them to me or to a server.
+
+Automatic backup of app data to your Google account (Android cloud backup) is switched off for Rustproof. If you transfer your data directly from one device to another when changing phones (e.g. via cable or your manufacturer's transfer app), Android may also copy Rustproof's data to the new device.
+
+If an error occurs in the app, it stores the technical error message (e.g. time, type of error and the affected part of the program) in an error log locally on your device. The log is not transferred automatically. I only receive it if you send it yourself via "Share error log", e.g. by email to me; section 7 applies to this.
 
 ## 3. Download via Google Play
 
@@ -54,7 +58,7 @@ The legal basis is your consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR), which you 
 
 ## 7. Contact by email
 
-If you send me an email, e.g. with a question or a feature request, I process your email address and the content of your message in order to answer your request (Art. 6(1)(f) GDPR). I use Gmail by Google for the mailbox. I delete your message once it has been dealt with and no retention obligation applies.
+If you send me an email, e.g. with a question or a feature request, I process your email address and the content of your message in order to answer your request (Art. 6(1)(f) GDPR). I use Gmail by Google for the mailbox. This also applies to an error log you send me. I delete your message once it has been dealt with and no retention obligation applies.
 
 ## 8. Suggesting features and voting
 
