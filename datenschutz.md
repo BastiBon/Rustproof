@@ -9,7 +9,7 @@ lang: de
 
 # Datenschutzerklärung für die App „Rustproof“
 
-Stand: 24.11.2026
+Stand: 09.12.2026
 
 Diese Datenschutzerklärung gibt es auch auf Englisch. Maßgeblich ist die deutsche Fassung.
 
@@ -26,7 +26,11 @@ Für alle Fragen zum Datenschutz erreichst du mich unter dieser E-Mail-Adresse.
 
 Rustproof speichert alle Einträge, die du anlegst (z. B. Aktivitäten, Punktwerte, Ziele, Strafregeln, Pläne und Verlauf), ausschließlich lokal auf deinem Gerät. Ich als Entwickler habe keinen Zugriff auf diese Daten. Die App benötigt kein Nutzerkonto und überträgt deine Einträge weder an mich noch an Dritte.
 
-Wenn du die App deinstallierst oder die App-Daten löschst, werden diese Daten von deinem Gerät entfernt. Über die Export-Funktion kannst du deine Daten vorher sichern.
+Wenn du die App deinstallierst oder die App-Daten löschst, werden diese Daten von deinem Gerät entfernt. Vorher kannst du sie über die Sicherungsfunktion als Datei speichern und später wiederherstellen, z. B. auf einem neuen Handy, oder über die Export-Funktion als CSV-Datei ausgeben. Wo du diese Dateien speicherst (z. B. auf deinem Gerät oder in einem Cloud-Speicher deiner Wahl), entscheidest du selbst; die App überträgt sie weder an mich noch an einen Server.
+
+Die automatische Sicherung von App-Daten in deinem Google-Konto (Android-Cloud-Sicherung) ist für Rustproof ausgeschaltet. Überträgst du beim Handywechsel deine Daten direkt von Gerät zu Gerät (z. B. per Kabel oder mit der Übertragungs-App deines Herstellers), kann Android dabei auch die Daten von Rustproof auf das neue Gerät kopieren.
+
+Tritt in der App ein Fehler auf, speichert sie die technische Fehlermeldung (z. B. Zeitpunkt, Art des Fehlers und betroffene Programmstelle) in einem Fehlerprotokoll lokal auf deinem Gerät. Das Protokoll wird nicht automatisch übertragen. Nur wenn du es über „Fehlerprotokoll teilen“ selbst verschickst, z. B. per E-Mail an mich, erhalte ich es; dafür gilt Abschnitt 7.
 
 ## 3. Download über Google Play
 
@@ -54,7 +58,7 @@ Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 l
 
 ## 7. Kontakt per E-Mail
 
-Wenn du mir eine E-Mail schreibst, z. B. mit einer Frage oder einem Funktionswunsch, verarbeite ich deine E-Mail-Adresse und den Inhalt deiner Nachricht, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Für das E-Mail-Postfach nutze ich Gmail von Google. Deine Nachricht lösche ich, sobald sie erledigt ist und keine Aufbewahrungspflicht besteht.
+Wenn du mir eine E-Mail schreibst, z. B. mit einer Frage oder einem Funktionswunsch, verarbeite ich deine E-Mail-Adresse und den Inhalt deiner Nachricht, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Für das E-Mail-Postfach nutze ich Gmail von Google. Das gilt auch für ein Fehlerprotokoll, das du mir schickst. Deine Nachricht lösche ich, sobald sie erledigt ist und keine Aufbewahrungspflicht besteht.
 
 ## 8. Funktionen vorschlagen und abstimmen
 
